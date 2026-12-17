@@ -1,0 +1,14 @@
+[package]
+name = "lines"
+version = "0.1.1"
+edition = "2021"
+description = "Fast file content search with regex and coloured output. Respects .gitignore patterns."
+license = "MIT"
+repository = "https://github.com/s-tech-labs/lines"
+
+[dependencies]
+ignore = "0.4.35"
+regex = "1.13.2"
+
+[dev-dependencies]
+tempfile = "3.27.0"
